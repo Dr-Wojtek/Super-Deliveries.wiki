@@ -13,9 +13,12 @@ The program calculates the distance it would take to deliver them:
 * One by one, going back and forth to the office
 * Sorted after distance from the office
 * Sorted after direction
-* And finally using the program's own logic and the A* search algorithm. The logicis summarized after the final route is displayed, as can be seen below.
+* And finally using the program's own logic and the A* search algorithm. The logic is summarized after the final route is displayed, as can be seen at the end of this page.
 
+The distances are compared and if Super Deliveries was the fastest, it increments a counter on a History table in the database, so for each run you can see how many times Super Deliveries was the best method of the total number of runs.
+Usually (in about 90% of the time) it is, and if it gets beaten it is very close to the sorted after direction method.
 
+The map is generated from a graph of data of addresses in New York City, also loaded from a database. 
 
 ![SP final](https://user-images.githubusercontent.com/99674687/201478646-99ad7c86-9d85-4f3a-aa08-1b943c88dca2.png)
 
